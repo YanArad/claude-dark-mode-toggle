@@ -9,7 +9,7 @@ export default function App() {
         <h1 className={styles.brand}>Dashboard</h1>
         <div className={styles.actions}>
           <ThemeToggle />
-          <span className={styles.profile} aria-hidden="true">\u{1F464}</span>
+          <span className={styles.profile} aria-hidden="true">👤</span>
         </div>
       </header>
       <main className={styles.main}>
