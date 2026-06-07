@@ -1,0 +1,39 @@
+.toggle {
+  background: none;
+  border: none;
+  padding: 4px;
+  cursor: pointer;
+  border-radius: 999px;
+}
+
+.toggle:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+.track {
+  display: inline-flex;
+  align-items: center;
+  width: 52px;
+  height: 28px;
+  padding: 2px;
+  border-radius: 999px;
+  background: var(--toggle-track);
+  transition: background 0.3s ease-in-out;
+}
+
+.thumb {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--toggle-thumb);
+  font-size: 14px;
+  transition: transform 0.3s ease-in-out;
+}
+
+[data-theme='dark'] .thumb {
+  transform: translateX(24px);
+}

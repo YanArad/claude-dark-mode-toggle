@@ -1,0 +1,33 @@
+:root,
+[data-theme='light'] {
+  /* Issue #4: light theme. Contrast >= 4.5:1 (#1a1a1a on #ffffff). */
+  --bg: #ffffff;
+  --text: #1a1a1a;
+  --border: #e0e0e0;
+  --toggle-track: #cccccc;
+  --toggle-thumb: #ffffff;
+  --focus-ring: #0066cc;
+}
+
+[data-theme='dark'] {
+  /* Issue #4: dark theme. Contrast >= 4.5:1 (#f0f0f0 on #2b2b2b). */
+  --bg: #2b2b2b;
+  --text: #f0f0f0;
+  --border: #444444;
+  --toggle-track: #555555;
+  --toggle-thumb: #2b2b2b;
+  --focus-ring: #66aaff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+  /* Issue #4: smooth theme transition. */
+  background: var(--bg);
+  color: var(--text);
+  transition: background 0.3s ease-in-out, color 0.3s ease-in-out;
+}
